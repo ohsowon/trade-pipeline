@@ -1,0 +1,24 @@
+# 환경변수 (비밀번호 포함)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Spark / 로컬 산출물
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+*.log
+
+# Airflow
+airflow/logs/
